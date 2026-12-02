@@ -47,7 +47,7 @@ Any code, executable files, or resources not obtained through our GitHub are unt
 
 **Not an official project of Sky: Children of the Light. Not approved by or associated with ThatGameCompany Inc. or Sky: Children of the Light.**
 
-**不是《光·遇》、《Sky: Children of the Light》的官方项目，未受网易及ThatSkyCompany Inc.的批准、与上述二者无关。**
+**不是《光·遇》、《Sky: Children of the Light》的官方项目，未受网易及ThatGameCompany Inc.的批准、与上述二者无关。**
 
 **DO NOT COMPARE OFFICIAL CONTENT OF THE GAME WITH MOD CONTENT. DO NOT PUBLICLY DISCLOSE THE EXISTENCE OF THE PROJECT.**
 
